@@ -18,7 +18,7 @@ The following are the predeclared names of `MISC`, in alphabetical order.
 
 [is_string](#is_string)
 
-[is_undefined](#is_undefined)
+[is_None](#is_None)
 
 [NaN](#NaN)
 
@@ -33,11 +33,11 @@ The following are the predeclared names of `MISC`, in alphabetical order.
 ## Predeclared Names
 
 ### display
-
+---
 Please use the python print() function instead.
 
 ### error
-
+---
 error(v,s)
 
 #### Parameters
@@ -51,7 +51,7 @@ error will raise a ValueError exception and terminate program execution
 None
 
 ### get_time
-
+---
 get_time()
 
 #### Parameters
@@ -63,11 +63,11 @@ get_time returns the epoch time
 float
 
 ### Infinity
-
+---
 Not implemented
 
 ### is_boolean
-
+---
 is_boolean(v)
 
 #### Parameters
@@ -79,7 +79,7 @@ checks if a given value is boolean. Returns True or False
 bool
 
 ### is_function
-
+---
 is_function(v)
 
 #### Parameters
@@ -91,7 +91,7 @@ checks if a given value is a function. Returns True or False
 bool
 
 ### is_number
-
+---
 is_number(v)
 
 #### Parameters
@@ -103,7 +103,7 @@ checks if a given value is an int or float. Returns True or False
 bool
 
 ### is_string
-
+---
 is_string(v)
 
 #### Parameters
@@ -115,7 +115,7 @@ checks if a given value is a string. Returns True or False
 bool
 
 ### is_None
-
+---
 is_None(v)
 
 #### Parameters
@@ -127,10 +127,11 @@ checks if a given value is == None. Returns True or False
 bool
 
 ### NaN
-
+---
 Not applicable.
 
 ### parse_int
+---
 parse_int(s, base)
 
 #### Parameters
@@ -144,7 +145,7 @@ Converts a number expressed as a string to base 10.
 int
 
 ### prompt
-
+---
 Not implemented
 
 ### runtime
@@ -152,7 +153,7 @@ Not implemented
 Not implemented
 
 ### stringify
-
+---
 stringify(v)
 
 #### Parameters
@@ -164,5 +165,5 @@ Convert a list or dict into string. Follows JSON stringify style.
 str
 
 ### undefined
-
+---
 Not applicable.
