@@ -77,7 +77,7 @@ sys.stdout.getvalue()
 
 > More details can be found in `runInContext` of `x-slang/src/index.ts`.
 
-#### Installing External Packages from PyPi (IMPORTANT!)
+#### Installing External Packages from PyPI (IMPORTANT!)
 For the [AST Generation](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/PythonAST) process, we rely on Python's (Pyodide.js) built in `ast` module to generate the abstract syntax tree.
 
 Then, we convert the output from Python's `ast` module into JSON before handing over to the [Syntax Analysis and Restriction](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Syntax_Analysis) module. However, that requires an external package, `ast2json` which is not built into Pyodide.js.
