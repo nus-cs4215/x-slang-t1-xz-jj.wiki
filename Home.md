@@ -20,11 +20,13 @@ A pipeline of processes will then take place to process the provided SICPy progr
 The result of the execution will then be returned to the `call_variant` function at `x-frontend` and the output is then displayed. 
 
 More detailed information can be found in their respective pages:
-- [Syntax Validation](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/ANTLR4)
-- [AST Generation](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/PythonAST)
-- [Syntax Analysis/ Restriction](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Syntax_Analysis)
-- [Injecting Predeclared Names](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Injecting_Modules)
-- [Pyodide.js](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Pyodide)
+- [x-frontend](https://github.com/nus-cs4215/x-frontend-t1-xz-jj/wiki)
+- x-slang
+    - [Syntax Validation](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/ANTLR4)
+    - [AST Generation](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/PythonAST)
+    - [Syntax Analysis/ Restriction](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Syntax_Analysis)
+    - [Injecting Predeclared Names](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Injecting_Modules)
+    - [Pyodide.js](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Pyodide)
 
 ## Getting Started
 
