@@ -22,7 +22,7 @@ SICPy §4 is a small programming language, adapted from Source §4, designed for
 
 You can use all features of SICPy §3 and all features that are introduced in chapter 4 of the textbook. Below are the features that SICPy §4 adds to SICPy §3.
 
-On top of that, we introduce additional syntaxes for SICPy §4 that were not in the textbook.
+On top of that, we introduce additional syntaxes for SICPy §4 that are not in the textbook.
 
 ### Tuples
 A tuple is a immutable data structure.
