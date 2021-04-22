@@ -6,6 +6,8 @@ The following are the predeclared names of `MISC`, in alphabetical order.
 
 [error](#error)
 
+[get_time](#get_time)
+
 [Infinity](#Infinity)
 
 [is_boolean](#is_boolean)
@@ -33,6 +35,8 @@ The following are the predeclared names of `MISC`, in alphabetical order.
 ### display
 
 ### error
+
+### get_time
 
 ### Infinity
 
