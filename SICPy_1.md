@@ -1,6 +1,6 @@
 # SICPy §1
 
-SCIPy §1 is a small programming language, adapted from the Source programming language, designed for the first chapter of the textbook Structure and Interpretation of Computer Programs, JavaScript Adaptation (SICP JS).
+SICPy §1 is a small programming language, adapted from Source §1, designed for the first chapter of the textbook Structure and Interpretation of Computer Programs, JavaScript Adaptation (SICP JS).
 
 ## What names are predeclared in SICPy §1?
 
