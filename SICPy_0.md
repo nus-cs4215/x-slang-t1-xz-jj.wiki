@@ -1,6 +1,6 @@
 # SICPy §0
 
-Source §0 is a very small programming language, designed for the first two lectures of CS4215, adapted from the Soruce programming language which was designed for the textbook Structure and Interpretation of Computer Programs, JavaScript Adaptation (SICP JS).
+SICPy §0 is a very small programming language, designed for the first two lectures of CS4215, adapted from the Soruce programming language which was designed for the textbook Structure and Interpretation of Computer Programs, JavaScript Adaptation (SICP JS).
 
 ## What names are predeclared in SICPy §0?
 
