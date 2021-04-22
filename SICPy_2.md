@@ -1,6 +1,6 @@
 # SICPy §2
 
-SCIPy §2 is a small programming language, adapted from Source §2, designed for the second chapter of the textbook Structure and Interpretation of Computer Programs, JavaScript Adaptation (SICP JS).
+SICPy §2 is a small programming language, adapted from Source §2, designed for the second chapter of the textbook Structure and Interpretation of Computer Programs, JavaScript Adaptation (SICP JS).
 
 ## What names are predeclared in SICPy 2?
 
