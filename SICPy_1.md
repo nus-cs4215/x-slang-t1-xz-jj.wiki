@@ -68,4 +68,4 @@ if True:
 >Note: You *CANNOT* use blocks elsewhere in your program, if you want to declare constants local to a specific scope. 
 
 ## Specifications
-Refer to this [document](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/sicpy/SICPy_Specs.pdf) for the specifications.
+Refer to this [document](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/sicpy/SICPy_1.pdf) for the specifications.

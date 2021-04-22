@@ -22,4 +22,4 @@ SICPy §2 provides a new primitive value, `None`, that serves as empty list.
 To work with lists, you can use the functions in the `LISTS` group of predeclared functions, already mentioned above.
 
 ## Specifications
-Refer to this [document](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/sicpy/SICPy_Specs.pdf) for the specifications.
+Refer to this [document](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/sicpy/SICPy_2.pdf) for the specifications.

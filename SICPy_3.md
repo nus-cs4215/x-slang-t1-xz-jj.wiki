@@ -78,4 +78,4 @@ x # expect [11, 21, 31]
 Lists (arrays in SICP terms) are not covered in the textbook.
 
 ## Specifications
-Refer to this [document](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/sicpy/SICPy_Specs.pdf) for the specifications.
+Refer to this [document](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/sicpy/SICPy_3.pdf) for the specifications.

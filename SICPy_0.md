@@ -43,4 +43,4 @@ In the REPL ("Read-Eval-Print-Loop") of a SICPy implementation, you can write
 The statements in such a sequence are evaluated in the given order. The result of evaluating the sequence is the result of evaluating the last statement in the sequence, in this case `2+2`. Read more about sequences in section 1.1.2 Naming and the Environment of the textbook.
 
 ## Specifications
-Refer to this [document](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/sicpy/SICPy_Specs.pdf) for the specifications.
+Refer to this [document](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/sicpy/SICPy_0.pdf) for the specifications.

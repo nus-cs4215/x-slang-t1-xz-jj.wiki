@@ -71,4 +71,4 @@ Accessing a key that has not been assigned yet will result in an error.
 Dictionaries are not covered in the textbook.
 
 ## Specifications
-Refer to this [document](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/sicpy/SICPy_Specs.pdf) for the specifications.
+Refer to this [document](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/sicpy/SICPy_4.pdf) for the specifications.
