@@ -2,9 +2,9 @@ The functions in `LISTS` provide useful functions for list processing, as introd
 
 ## List of predeclared names
 
-[accumulate](####accumulate)
+[accumulate](###accumulate)
 
-[append](####append)
+[append](###append)
 
 [build_list](###build_list)
 
