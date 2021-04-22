@@ -12,7 +12,8 @@ The following are the predeclared names of `PAIRMUTATORS`, in alphabetical order
 set_head(p, x)
 
 #### Parameters
-> p : pair : given pair </br>
+> p : pair : given pair
+>
 > x : value : given value 
 
 changes the pair p such that its head is x.
@@ -24,7 +25,8 @@ None
 set_tail(p, x) 
 
 #### Parameters
-> p : pair : given pair </br>
+> p : pair : given pair
+>
 > x : value : given value 
 
 changes the pair p such that its tail is x.
