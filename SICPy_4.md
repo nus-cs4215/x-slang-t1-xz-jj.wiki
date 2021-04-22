@@ -63,7 +63,8 @@ y = x["apple"] # expect 1
 ```
 Like pairs/lists, dictionaries can be mutated in SICPy §4. This is done using dictionary assignment:
 ```
-x["apple"] = 9 
+x["orange"] = 9 
+y = x["apple"] + x["orange"] # expect 10
 ```
 Accessing a key that has not been assigned yet will result in an error.
 
