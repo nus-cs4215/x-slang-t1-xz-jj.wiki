@@ -2,51 +2,51 @@ The functions in `LISTS` provide useful functions for list processing, as introd
 
 ## List of predeclared names
 
-[accumulate](###-accumulate)
+[accumulate](#-accumulate)
 
-[append](###-append)
+[append](#-append)
 
-[build_list](###-build_list)
+[build_list](#-build_list)
 
-[draw_data](###-draw_data)
+[draw_data](#-draw_data)
 
-[enum_list](###-enum_list)
+[enum_list](#-enum_list)
 
-[equal](###-equal)
+[equal](#-equal)
 
-[filter](###-filter)
+[filter](#-filter)
 
-[for_each](###-for_each)
+[for_each](#-for_each)
 
-[head](###-head)
+[head](#-head)
 
-[is_list](###-is_list)
+[is_list](#-is_list)
 
-[is_null](###-is_null)
+[is_null](#-is_null)
 
-[is_pair](###-is_pair)
+[is_pair](#-is_pair)
 
-[length](###-length)
+[length](#-length)
 
-[list](###-list)
+[list](#-list)
 
-[list_ref](###-list_ref)
+[list_ref](#-list_ref)
 
-[list_to_string](###-list_to_string)
+[list_to_string](#-list_to_string)
 
-[map](###-map)
+[map](#-map)
 
-[member](###-member)
+[member](#-member)
 
-[pair](###-pair)
+[pair](#-pair)
 
-[remove](###-remove)
+[remove](#-remove)
 
-[remove_all](###-remove_all)
+[remove_all](#-remove_all)
 
-[reverse](###-reverse)
+[reverse](#-reverse)
 
-[tail](###-tail)
+[tail](#-tail)
 
 ## Predeclared Names
 
