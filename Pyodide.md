@@ -75,6 +75,8 @@ sys.stdout = io.StringIO()
 sys.stdout.getvalue()
 ```
 
+> More details can be found in `runInContext` of `x-slang/src/index.ts`.
+
 #### Installing External Packages from PyPi (IMPORTANT!)
 For the [AST Generation](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/PythonAST) process, we rely on Python's (Pyodide.js) built in `ast` module to generate the abstract syntax tree.
 
@@ -94,4 +96,6 @@ async function initPyodide() {
 }
 ```
 The (async) helper function `initPyodide()` uses the built in `micropip` package to download the `ast2json` from the PyPI servers. Once downloaded, the package `ast2json` is promptly loaded into the environment.
+
+> More details can be found in `x-slang/src/index.ts`.
 
