@@ -8,6 +8,17 @@ For more info about SICPy, please refer [here](https://github.com/nus-cs4215/x-s
 
 SICPy is a series of sublanguages of Python, adapted from the Source programming language used in the textbook Structure and Interpretation of Computer Programs, JavaScript Adaptation (SICP JS). This project comprises of two components, `x-slang` and `x-frontend` which makes up the SICPy Academy. The SICPy Playground comes with linting functionalities for better coding experiences.
 
+### SICPy
+
+SICPy consists of five sublanguages of Python, i.e., from SICPy §0-§4.
+
+The following pages define the scope of each respective chapters as well as links to their specifications in BNF:
+- [SICPy §0](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/SICPy_0)
+- [SICPy §1](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/SICPy_1)
+- [SICPy §2](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/SICPy_2)
+- [SICPy §3](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/SICPy_3)
+- [SICPy §4](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/SICPy_4)
+
 ### Execution Flow
 The following diagram illustrates the execution flow of the SICPy Playground.
 
