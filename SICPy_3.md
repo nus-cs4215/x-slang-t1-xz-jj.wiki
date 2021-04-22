@@ -12,7 +12,7 @@ SICPy §3 is a small programming language, adapted from Source §3, designed for
 
 [PAIRMUTATORS](https://source-academy.github.io/source/PAIRMUTATORS/index.html): Mutating pairs
 
-[ARRAYS](): *Work-in-progress...*
+[ARRAYS](): N/A
 
 [STREAMS](): *Work-in-progress...*
 
