@@ -50,4 +50,4 @@ For TODOs/ issues related to SICPy (x-slang), checkout [TODOs.md](https://github
 
 
 ## Slides
-The slides used for the presentation can be found [here](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/XZ_JJ_Project_Presentation.pdf).
+The slides used for the presentation on April 7, 2021 can be found [here](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/master/docs/XZ_JJ_Project_Presentation.pdf).
