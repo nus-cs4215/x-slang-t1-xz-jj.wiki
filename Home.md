@@ -6,8 +6,25 @@ For more info about SICPy, please refer [here](https://github.com/nus-cs4215/x-s
 
 ## Overview
 
-<!-- TODO: Brief introduction about the project -->
-[img of execution flow]
+SICPy is a series of sublanguages of Python, adapted from the Source programming language used in the textbook Structure and Interpretation of Computer Programs, JavaScript Adaptation (SICP JS). This project comprises of two components, `x-slang` and `x-frontend` which makes up the SICPy Academy. The SICPy Playground comes with linting functionalities for better coding experiences.
+
+### Execution Flow
+The following diagram illustrates the execution flow of the SICPy Playground.
+
+![execution flow](https://raw.githubusercontent.com/nus-cs4215/x-slang-t1-xz-jj/master/docs/images/Execution_Flow.jpg)
+
+First, upon receipt of the the user's code input from `x-frontend`, the `call_variant` function would handover the input to `x-slang`'s `runInContext` along with context related info (i.e., variant of sublanguage used).
+
+A pipeline of processes will then take place to process the provided SICPy program from the user, starting with the *syntax validation* process through ANTLR4. Subsequently, the *abstract syntax tree* in the form of Zephyr Abstract Syntax Description Language (ASDL) would be generated using Python's AST module. Using the generated AST, the *syntax analysis* process would take place, and only permitted syntaxes as defined in the respective sublanguage variants would pass. Depending on the variant/ sublanguage, *specific predeclared names/ modules* would be *injected* to the execution environment right before handing over the user's SICPy program for execution in Pyodide.js.
+
+The result of the execution will then be returned to the `call_variant` function at `x-frontend` and the output is then displayed. 
+
+More detailed information can be found in their respective pages:
+- [Syntax Validation](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/ANTLR4)
+- [AST Generation](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/PythonAST)
+- [Syntax Analysis/ Restriction](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Syntax_Analysis)
+- [Injecting Predeclared Names](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Injecting_Modules)
+- [Pyodide.js](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Pyodide)
 
 ## Getting Started
 
