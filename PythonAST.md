@@ -1,8 +1,8 @@
 ## AST Generation
 
-Later in [Syntax Analysis/ Restriction](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Syntax_Analysis), we perform it based on the abstract syntax tree of Python.
+To restrict the syntaxes/ keywords in each of the SICPy chapters, we first generate the the abstract syntax tree of Python and then perform the restrictions based on the output of the AST [see Syntax Analysis/ Restriction](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Syntax_Analysis).
 
-We rely on Python's built in [ast](https://docs.python.org/3/library/ast.html) module, to generate the AST. In `x-slang/src/index.ts`, one can notice that we use Pyodide.js to return the generated AST in JSON format.
+To generate the AST, we rely on Python's built in [ast](https://docs.python.org/3/library/ast.html) built-in module. To ease the parsing of the AST, we converted it into JSON format. The generation of the AST and the conversion to JSON was done natively in Python via Pyodide.js [x-slang](https://github.com/nus-cs4215/x-slang-t1-xz-jj/src/index.ts).
 
 Example:
 ```python
