@@ -13,7 +13,7 @@ An example of a generated parse tree:
 ---
 In order to walk a ANTLR4 parse tree, we declare a visitor or a listener in a manner specified by ANTLR4's specifications. An example of a listener (written in Java) is given [here](https://github.com/antlr/antlr4/blob/master/doc/listeners.md). Listeners function primarily as event listeners that get triggered whenever a certain Python grammar was encountered in the parse tree. Listeners offer less autonomy to its users compared to visitors as the walk was premeditated by the ParseTreeListener class in ANTLR4. Nevertheless, we deemed that this functionality was enough for our use-case, as we simply only need to filter away/ block out syntaxes that students weren't suppose to use in specific SICPy chapters. 
 
-Visitors are different from listeners in the manner that its users can control how the walk along the parse tree can be performed. For example, depending on their use cases, users explicitly choose whether to do depth or breadth traversals. Also, before traversing to a new node, the present node in the parse tree can be stashed (for example in a stack) so that one can revisit (or trace back the walked path) the node once all of its descendants were visited.
+<!-- Visitors are different from listeners in the manner that its users can control how the walk along the parse tree can be performed. For e xample, depending on their use cases, users explicitly choose whether to do depth or breadth traversals. Also, before traversing to a new node, the present node in the parse tree can be stashed (for example in a stack) so that one can revisit (or trace back the walked path) the node once all of its descendants were visited. -->
 
 # Encountered Problems
 --- 
