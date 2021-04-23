@@ -2,6 +2,8 @@
 
 For the syntax validation process, we rely on ANTLR4 to perform the necessary checking before proceeding to the next step, i.e., AST generation. This process allows the user program to be checked and fine-grained error messages can be returned to the user, if any.
 
+See `verify_syntax()` in `src/sicpy/syntax_verifier.ts`.
+
 > However, due to unforeseen circumstances, this module is currently disabled. See [below](##-encountered-issues) for more details.
 
 ### ANTLR4
