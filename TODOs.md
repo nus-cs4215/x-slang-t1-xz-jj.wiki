@@ -1,0 +1,4 @@
+- [ ] Replace generation of AST (currently using Python AST module) with another parser (such as [ohm](https://github.com/harc/ohm?utm_source=tldrnewsletter)).
+- [ ] Complete the implementation of the predeclared functions in each of the SICPy chapters.
+- [ ] Implementation of MCE-like evaluate/apply interpreter. This enables big-step evaluation, which could allow us to integrate with Source Academy's stepper tool with the Python source codes. (Incidentally, this was accomplished by another CS4215 project group, perhaps  an opportunity to integrate our work together?)
+- [ ] Web worker integration: Having pyodide running on web workers. This enables the detection of infinite loops under Source Academy.
