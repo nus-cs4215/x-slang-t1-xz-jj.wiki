@@ -1,9 +1,10 @@
-Syntax Analyser
-===
+## Syntax Analysis/ Restriction
 
 Each chapter of SICPy opens up new computing concepts for students to learn. Of course, this also means that there is a need to restrict some functionalities the students can access to in each chapter. SICPy accomplish this by analysing the Python AST that was generated from the students' source code. 
 
-The evaluate function that is responsible for analysing the AST can be found [here](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/a81740af8b0286b5aebacfc78b50b6a684e52bb4/src/parser/parser_python.ts#L160). 
+More info about the AST can be found [here](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/PythonAST). While the relevant implementation for this can be found under `src/parser/parser_python.ts` (we apologize for the bad naming). 
+
+The evaluate (aka analyzer) function that is responsible for analysing the AST can be found [here](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/a81740af8b0286b5aebacfc78b50b6a684e52bb4/src/parser/parser_python.ts#L160). 
 
 ```typescript
 function evaluate(component: JSON, context:object):any{
@@ -18,9 +19,9 @@ function evaluate(component: JSON, context:object):any{
             ...
 ```
 
-evaluate() takes in a component object, which is a AST expressed in JSON format. The context object consists of configurable values such as which SICPy chapter the user is currently using. The function then walk the AST sequentially, assessing if a functionality is allowed or disallowed. 
+`evaluate()` takes in a component object, which is a AST expressed in JSON format. The context object consists of configurable values such as which SICPy chapter the user is currently using. The function then walk the AST sequentially, assessing if a functionality is allowed or disallowed. 
 
-The selector functions (e.g. is_Module, is_Interactive, etc) checks which of the python syntaxes the AST is currently walking, and calls the corresponding analyser function (e.g. Module_, Interactive(), etc). An example analyser function for [For](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/a81740af8b0286b5aebacfc78b50b6a684e52bb4/src/parser/parser_python.ts#L523) is given below:
+The selector functions (e.g. is_Module, is_Interactive, etc) checks which of the Python syntaxes the AST is currently walking, and calls the corresponding analyzer function (e.g. Module_, Interactive(), etc). An example analyzer function for [For](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/a81740af8b0286b5aebacfc78b50b6a684e52bb4/src/parser/parser_python.ts#L523) is given below:
 
 ```Typescript
 function For_(component, context){
@@ -57,8 +58,7 @@ function For_(component, context){
 
 For have 4 sub-components namely target, iter, body and orelse. The analyser function will extract each sub-component and pass them into the evaluate function, so as to examine if any of the sub-components are using permitted syntaxes. 
 
-# Switch board
----
+###  Switch board
 SICPy allows an instructor to easily configure the allowable keywords/ syntaxes in each of the SICPy chapters through a logic switch board. The code for the switch board can be found [here](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/a81740af8b0286b5aebacfc78b50b6a684e52bb4/src/parser/parser_python.ts#L9). 
 
 ```Typescript
@@ -88,4 +88,4 @@ const rules = { '0' :
                     'IsNot':false,          'In':false,           'NotIn':false},
 ```
 
-The instructor can simply switch on or off a certain functionality above, by ascribing the value true or false such as shown in the table above. 
+An instructor can simply switch on or off a certain functionality above, by ascribing the value true or false such as shown in the table above. 
