@@ -11,9 +11,22 @@ An example of a generated parse tree:
 
 # Vistors and Listeners
 ---
+In order to walk a ANTLR4 parse tree, we declare a visitor or a listener in a manner specified by ANTLR4's specifications. An example of a listener written in Java is given [here](https://github.com/antlr/antlr4/blob/master/doc/listeners.md). Listeners function primarily as event listeners that get triggered whenever a certain Python grammar was encountered in the parse tree. Listeners offer less autonomy to its users as the walk was premeditated by the ParseTreeListener class in ANTLR4. Nevertheless, we deemed that this functionality was enough for our use-case, as we simply only need to filter away/ block out syntaxes that students weren't suppose to use in specific SICPy chapters. 
 
+Visitors are different from listeners in the manner that its users can control how the walk along the parse tree can be performed. For example, depending on their use cases, users explicitly choose whether to do depth or breadth traversals. Also, before traversing to a new node, the present node in the parse tree can be stashed (for example in a stack) so that one can revisit (or trace back the walked path) the node once all of its descendants were visited.
 
 # Encountered Problems
 --- 
-## Unusual parse trees
+## Unusual Python parse tree
+Initially we thought that Listeners alone are sufficient for our use case -- we simply need to know what keywords are used by in the source code. One way to do this is to install listeners for specific keywords, and shall these listeners get triggered and called, we will return a flag that tells us the forbidden keywords that were used in the students' code.
+
+However, we quickly found out that listener event handlers does not provide the required information about the context surrounding the keyword when it was triggered. 
+
 ## Missing definitions
+
+Definitions such as list comprehension, function descriptors, etc are clearly missing from Python's grammar. As a result, the ANTLR4 parser was unable to recognise many of the legitimate Python constructs. 
+
+## Parser only parse one expression at a time
+
+The generated ANTLR4 parser does not parse the entire program at once, but instead expression by expression. This is a big issue, as each expression is evaluated independently of each other. We expended much time to remedy this problem in our project. In the end, we found that this was part of a bigger issue in the Python3 grammar [1061](https://github.com/antlr/grammars-v4/issues/1061) [1073](https://github.com/antlr/grammars-v4/issues/1073) [1078](https://github.com/antlr/grammars-v4/issues/1078)
+[1086](https://github.com/antlr/grammars-v4/issues/1086) [1352](https://github.com/antlr/grammars-v4/issues/1352) [1646](https://github.com/antlr/grammars-v4/issues/1646) [1801](https://github.com/antlr/grammars-v4/issues/1801)
