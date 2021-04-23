@@ -2,6 +2,8 @@ This document describes the list of future extensions/ work-in-progresses that c
 
 ## Table of Contents
 
+[Success vs Errors](#success-vs-errors)
+
 [Syntax Validation and Analysis](#syntax-validation-and-analysis)
 
 [Predeclared Names](#predeclared-names)
@@ -9,6 +11,11 @@ This document describes the list of future extensions/ work-in-progresses that c
 [Integrating with other Python implementations](#integrating-with-other-python-implementations)
 
 [Web Workers](#web-workers)
+
+## Success vs Errors
+For the time being, `runInContext()` only returns Promises with `success` flags. This was to simplify our development process (we were not really familiar with web-related frameworks). Hence, the trick was to treat everything as `success` messages.
+
+For a better SICPy Academy experience, one potential direction would be to rectify this. More can be found under `src/index.ts`'s `runInContext` function.
 
 ## Syntax Validation and Analysis
 The existing ANTLR4 grammar `Python3.g4` is plagued by issues (see [here](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/ANTLR4)). Currently, this module is disabled, hence we are giving up fine-grained error messaging for the time being.
