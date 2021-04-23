@@ -12,4 +12,6 @@ Following the pedagogy in SICP JS, beginning with chapter §0 and up to §4, stu
 Visit the [TODOs](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/TODOs) lists and [Quick Start](https://github.com/nus-cs4215/x-frontend-t1-xz-jj/wiki/Quick-Development-Guide) guides to take a glimpse on how to kick start development of SICPy Academy.
 
 ## About Us
-Khoo Xin Zhe is currently a PhD student in NUS pursuing focusing on computer networking research. Ang Jun Jie is a masters student in NUS majoring in the CyberSecurity track. They met in CS4215 and became close friends very quickly. Both share the same enthusiasm in programming languages implementations, computer science and often talk about these subjects with the company of good food. 
+Khoo Xin Zhe is currently a PhD student in NUS. His research interests are in programmable networks. 
+Ang Jun Jie is a masters student in NUS majoring in the CyberSecurity track. 
+They met in CS4215 and became close friends very quickly. Both share the same enthusiasm in programming languages implementations, computer science and often talk about these subjects with the company of good food. 
