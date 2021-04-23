@@ -32,3 +32,8 @@ Definitions such as list comprehension, function descriptors, etc are clearly mi
 
 The generated ANTLR4 parser does not parse the entire program at once, but instead expression by expression. This is a big issue, as each expression is evaluated independently of each other. We expended much time to remedy this problem in our project. In the end, we found that this was part of a bigger issue in the Python3 grammar [1061](https://github.com/antlr/grammars-v4/issues/1061) [1073](https://github.com/antlr/grammars-v4/issues/1073) [1078](https://github.com/antlr/grammars-v4/issues/1078)
 [1086](https://github.com/antlr/grammars-v4/issues/1086) [1352](https://github.com/antlr/grammars-v4/issues/1352) [1646](https://github.com/antlr/grammars-v4/issues/1646) [1801](https://github.com/antlr/grammars-v4/issues/1801)
+
+# Updating Python Grammar to 3.8
+---
+
+The current supported Python3 Grammar in the Github repository is supported up to Python v3.6. We extended the Grammar to v3.8, and issued a [pull request](https://github.com/) to the development team. 
