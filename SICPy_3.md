@@ -23,7 +23,7 @@ You can use all features of SICPy §2 and all features that are introduced in ch
 ### While loops
 A while loop repeatedly evaluates a predicate and if the predicate returns true, evaluates a given block. The evaluation terminates when the predicate returns false. Example:
 
-```
+```python
 x = 0
 while x < 10 :
     print(x)
@@ -36,7 +36,7 @@ While loops are not covered in the textbook.
 For loops iterate through iterables (e.g., lists).
 An example of iterating through a range of numbers is as follow:
 
-```
+```python
 for x in range(10):
     print(x)
 ```
@@ -49,7 +49,7 @@ To avoid confusion, the `list` mentioned in this section refers to Python's `lis
 
 Lists are created using literal list expressions, as follows:
 
-```
+```python
 my_array = [10, 20, 30]
 ```
 
@@ -57,12 +57,12 @@ my_array = [10, 20, 30]
 
 A list can be accessed using list expressions, with a given key:
 
-```
+```python
 my_array[0] + my_array[1] + my_array[2] # expect 60
 ```
 Like pairs, lists can be changed in SICPy §3. This is done using list assignment:
 
-```
+```python
 my_array[1] = 200
 ```
 
@@ -70,7 +70,7 @@ You can use any list index in list assignment; the list will automatically adjus
 
 Additionally, list comprehensions allow one to return a new list by iterating the list and performing certain operations with certain conditions. Example:
 
-```
+```python
 x = [i + 1 for i in my_array]
 x # expect [11, 21, 31]
 ```

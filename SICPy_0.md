@@ -20,7 +20,7 @@ Fairly straightforward, an example would be `1 + 1 * 2`.
 
 Within expressions, you can let a predicate determine whether a consequent expression gets evaluated or an alternative expression. This is done by writing, for example
 
-```
+```python
 3 if 1==1 else 4
 ```
 
@@ -36,7 +36,7 @@ More on these two boolean operators in textbook section 1.1.6 Conditional Expres
 ### Sequences
 One can write multiple statements in a row. 
 In the REPL ("Read-Eval-Print-Loop") of a SICPy implementation, you can write
-```
+```python
 1+1
 2+2
 ```

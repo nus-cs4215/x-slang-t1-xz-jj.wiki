@@ -27,12 +27,12 @@ On top of that, we introduce additional syntaxes for SICPy §4 that are not in t
 ### Tuples
 A tuple is a immutable data structure.
 One can perform tuple-like such assignments:
-```
+```python
 x,y,z = 1,2,3 
 w = 1,2,3 # (1, 2, 3)
 ```
 Accessing tuples are similar to access Python lists via the indexes.
-```
+```python
 y = x[0] + x[1] # expect 3
 ```
 
@@ -41,7 +41,7 @@ Tuples is not covered in the textbook.
 ### Except Handling
 Exception handling is a vital component for programs so that programs would not terminate in the event of errors, such as when one performs division by zero. A try-statement can have more than one except clause. More info can be found [here](https://docs.python.org/3/tutorial/errors.html#handling-exceptions).
 
-```
+```python
 try:
     1/0
 except e:
@@ -53,16 +53,16 @@ Exception handling is not covered in the textbook.
 ### Python Dictionaries
 Dictionaries are also known as hash maps in other programming languages.
 A dictionary can be created using literal dictionary expressions, example:
-```
+```python
 x = {"apple" : 1, "orange": 2}
 ```
 
 A dictionary can be access using dictionary access expressions, using key:
-```
+```python
 y = x["apple"] # expect 1
 ```
 Like pairs/lists, dictionaries can be mutated in SICPy §4. This is done using dictionary assignment:
-```
+```python
 x["orange"] = 9 
 y = x["apple"] + x["orange"] # expect 10
 ```
