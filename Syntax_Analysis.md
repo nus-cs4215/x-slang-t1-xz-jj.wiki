@@ -62,7 +62,7 @@ For have 4 sub-components namely target, iter, body and orelse. The analyser fun
 SICPy allows an instructor to easily configure the allowable keywords/ syntaxes in each of the SICPy chapters through a logic switch board. The code for the switch board can be found [here](https://github.com/nus-cs4215/x-slang-t1-xz-jj/blob/a81740af8b0286b5aebacfc78b50b6a684e52bb4/src/parser/parser_python.ts#L9). 
 
 ```Typescript
-st rules = { '0' : 
+const rules = { '0' : 
                     {'Module':true,         'Interactive':false,  'Expression':false,
                     'FunctionType':false, 'FunctionDef':false,  'AsyncFunctionDef':false,
                     'ClassDef':false,       'Return':false,       'Delete':false,       'Assign':false,
