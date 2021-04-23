@@ -13,4 +13,4 @@ Visit the [To](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/TODOs)-[Dos](
 
 # About us
 ---
-Khoo Xin Zhe is currently a PhD student in NUS pursuing SDN research. Ang Jun Jie is a masters student in NUS majoring in the CyberSecurity track. They met in CS4215 and became close friends very quickly. Both share the same enthusiasm in programming languages implementations, computer science and good food. 
+Khoo Xin Zhe is currently a PhD student in NUS pursuing SDN research. Ang Jun Jie is a masters student in NUS majoring in the CyberSecurity track. They met in CS4215 and became close friends very quickly. Both share the same enthusiasm in programming languages implementations, computer science and often talk about these subjects with the company of good food. 
