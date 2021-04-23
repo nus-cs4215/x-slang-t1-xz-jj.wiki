@@ -4,6 +4,8 @@ We quote:
 
 SICPy *is the Python version of that*.
 
+You can now access SICPy [here](http://174.138.16.102:8000)!
+
 SICPy Academy allows students to type in Python source code (instead of JS!) and have them evaluated  at once in the front end. At the same time, part of the [source pre-declared functions](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Injecting_Modules) up to Source §3 (such as list, append, etc) are also available in SICPy. SICPy implements code auto-completion, and is compatible the with React-Ace editor [syntax highlighting](https://github.com/nus-cs4215/x-frontend-t1-xz-jj/wiki/Quick-Development-Guide#linting). 
 
 Following the pedagogy in SICP JS, beginning with chapter §0 and up to §4, students are limited to a subset of Python syntaxes/ keywords. As the students work through the chapters, they are progressively introduced to newer computing concepts. SICPy does this restriction of syntaxes by [first compiling the source code into an abstract syntax tree](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/PythonAST). We then use our [syntax analyzer](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Syntax_Analysis) to walk through the AST and filter out any restricted syntaxes (based on the chapter §x the student is using). Shall the code pass the syntax analyser, it is passed to the [pyodide](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Pyodide) interpreter to be executed. The results are returned and presented in the Source Academy front end. 
